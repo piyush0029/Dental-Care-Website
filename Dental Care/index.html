@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bright Dental Care</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="shortcut icon" href="assets/images/favicon.ico" type="image/x-icon">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#home">
+        <img src="assets/images/Logo (2).png" alt="Bright Dental Care" height="60">
+      </a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navmenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navmenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#treatments">Treatments</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="#privacy">Privacy</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section id="home" class="hero-section d-flex align-items-center text-center text-white">
+    <div class="hero-arrow left" onclick="prevSlide()">&#10094;</div>
+    <div class="hero-arrow right" onclick="nextSlide()">&#10095;</div>
+    <div class="container position-relative z-2">
+      <h1 class="display-5 fw-bold">Specialized Dental Care for Women, Children & Families</h1>
+      <p class="lead mt-3">Experience compassionate, expert-led dental services tailored to your needs in a modern and welcoming environment.</p>
+      <div class="mt-4">
+        <a href="#contact" class="btn btn-primary btn-lg me-3">Fix an Appointment</a>
+        <a href="#contact" class="btn btn-outline-light btn-lg">Emergency Dental Support</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="trust-banner text-center">
+    <h5>You are always in safe hands. We are ready to help, anytime.</h5>
+  </section>
+
+  <section class="container py-5">
+    <h2 class="section-heading text-center mb-5">Why Choose Bright Dental Care?</h2>
+    <div class="row g-4">
+      <div class="col-md-3"><div class="premium-card"><h5>All-in-One Care</h5><p>From general dentistry to specialized treatments, everything under one roof.</p></div></div>
+      <div class="col-md-3"><div class="premium-card"><h5>Experienced Doctors</h5><p>Our dentists are professionally trained and committed to personalized patient care.</p></div></div>
+      <div class="col-md-3"><div class="premium-card"><h5>Patient-Centric Approach</h5><p>We prioritize comfort, safety, and transparency in every treatment.</p></div></div>
+      <div class="col-md-3"><div class="premium-card"><h5>Technology-Driven Services</h5><p>Modern tools and equipment ensure precise and safe treatments.</p></div></div>
+    </div>
+  </section>
+
+  <section id="about" class="container py-5">
+    <div class="about-section">
+      <h2 class="text-center mb-4 section-heading">Get to Know Dr. K Patel</h2>
+      <p>Bringing over 20 years of expertise, Dr. K Patel stands as a leading figure in modern dentistry. She began her professional journey after graduating in 2000 and later established Bright Dental Care with a clear vision to make high-quality dental care accessible to all.</p>
+      <p>At Bright Dental Care, we believe that a healthy smile is a gateway to confidence and wellbeing. Our clinic blends advanced dental technology with a warm, patient-friendly environment so every visit feels comfortable and stress-free.</p>
+      <h4 class="mt-5">Our Vision & Mission</h4>
+      <p>Our mission is to redefine oral healthcare by delivering personalized, compassionate, and advanced dental services. Our vision is to be a leading force in modern dentistry, known for setting new standards in patient care, innovation, and community engagement.</p>
+      <h4 class="mt-5">Our Team of Doctors</h4>
+      <ul>
+        <li>Dr. K Patel (Founder)</li>
+        <li>Dr. Priyanka Yadav (Prosthodontist)</li>
+        <li>Dr. Shikha Bhargava (Endodontist)</li>
+        <li>Dr. UC Sinha (Dental Surgeon)</li>
+        <li>Dr. Sneha N (Orthodontist)</li>
+        <li>Dr. Priyanka Singh (Implantologist)</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="clinic-facilities">
+    <div class="container">
+      <h2 class="section-title">Clinic Facilities</h2>
+      <div class="facilities-grid">
+        <div class="facility-card"><div class="icon">🅿️</div><h3>Hassle-Free Parking</h3><p>Spacious and secure parking available for all patients.</p></div>
+        <div class="facility-card"><div class="icon">⏰</div><h3>Doctors Available Daily</h3><p>Open every day from 9 AM to 9 PM for your convenience.</p></div>
+        <div class="facility-card"><div class="icon">🚗</div><h3>Pickup & Drop Support</h3><p>Transportation assistance available upon request.</p></div>
+        <div class="facility-card"><div class="icon">♿</div><h3>Wheelchair Access</h3><p>Fully accessible facilities ensuring comfort for all patients.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="treatments" class="services-section py-5">
+    <div class="container">
+      <h2 class="section-heading text-center mb-5">Our Treatments</h2>
+      <div class="row g-4">
+        <div class="col-md-6"><div class="card p-3 shadow-sm h-100"><h5>Teeth Cleaning & Scaling</h5><p>Advanced gum care using gentle, modern techniques to restore oral health.</p></div></div>
+        <div class="col-md-6"><div class="card p-3 shadow-sm h-100"><h5>Tooth Filling</h5><p>High-quality restorations that repair decay and protect your natural tooth.</p></div></div>
+        <div class="col-md-6"><div class="card p-3 shadow-sm h-100"><h5>Tooth Extraction</h5><p>Safe, comfortable care for decayed or damaged teeth that need removal.</p></div></div>
+        <div class="col-md-6"><div class="card p-3 shadow-sm h-100"><h5>Artificial Complete Denture</h5><p>Customized full-mouth replacement for comfort, function, and confidence.</p></div></div>
+        <div class="col-md-6"><div class="card p-3 shadow-sm h-100"><h5>Dental Implants</h5><p>Permanent solutions for missing teeth that look and feel natural.</p></div></div>
+        <div class="col-md-6"><div class="card p-3 shadow-sm h-100"><h5>Root Canal Therapy</h5><p>Gentle treatment to remove infection and save the natural tooth.</p></div></div>
+        <div class="col-md-6"><div class="card p-3 shadow-sm h-100"><h5>Teeth Whitening</h5><p>Professional bleaching that lifts stains and brightens your smile.</p></div></div>
+        <div class="col-md-6"><div class="card p-3 shadow-sm h-100"><h5>Orthodontic Braces & Aligners</h5><p>Discreet, personalized care to straighten teeth and improve bite function.</p></div></div>
+      </div>
+      <div class="text-center mt-5">
+        <a href="#contact" class="btn btn-primary btn-lg">Book a Consultation</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq-section">
+    <div class="container">
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <div class="faq">
+        <div class="faq-item"><button class="faq-question">Can medication completely relieve tooth pain?</button><div class="faq-answer"><p>Not entirely. Professional treatment is needed to address the underlying cause.</p></div></div>
+        <div class="faq-item"><button class="faq-question">Does teeth scaling damage enamel?</button><div class="faq-answer"><p>No. Scaling removes plaque and tartar safely and does not create gaps or damage enamel.</p></div></div>
+        <div class="faq-item"><button class="faq-question">How often should I visit a dentist?</button><div class="faq-answer"><p>Every six months for routine check-ups and preventive care.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="container py-5">
+    <h2 class="section-heading text-center mb-4">We would love to hear from you</h2>
+    <div class="emergency-payment-banner mb-4">
+      <h4>Emergency Dental Support</h4>
+      <p>Need urgent care? Reach us now and avoid the queue.</p>
+      <a href="mailto:info@brightdentalcare.in?subject=Emergency%20Dental%20Support" class="btn btn-success btn-lg px-4">Pay Now</a>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6">
+        <form id="contactForm">
+          <input type="text" class="form-control mb-3" placeholder="Name" required>
+          <input type="email" class="form-control mb-3" placeholder="Email" required>
+          <input type="text" class="form-control mb-3" placeholder="Phone Number" required>
+          <textarea class="form-control mb-3" rows="4" placeholder="Your Message"></textarea>
+          <button class="btn btn-primary w-100">Submit</button>
+        </form>
+      </div>
+      <div class="col-md-6">
+        <h5>Reach Us</h5>
+        <p>📍 11/216, Main Road, Bikramgarh, Kolkata, West Bengal 700095</p>
+        <p>📧 info@brightdentalcare.in</p>
+        <p>📞 +91 XXXXXXXXXX / +91 XXXXXXXXXX</p>
+        <p>🕘 Sunday to Saturday: 9am - 11pm</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="privacy" class="container py-5">
+    <div class="about-section">
+      <h2 class="text-center mb-4 section-heading">Privacy Policy</h2>
+      <p>At Bright Dental Care, we are committed to protecting your privacy. This policy explains how we collect, use, and safeguard the information you share with us.</p>
+      <h4 class="mt-4">Information We Collect</h4>
+      <p>We may collect your name, email address, phone number, and other details you voluntarily provide through our contact forms or appointment requests.</p>
+      <h4 class="mt-4">How We Use It</h4>
+      <p>Collected information is used to respond to your inquiries, support appointment requests, and improve the experience on our website.</p>
+      <h4 class="mt-4">Data Security</h4>
+      <p>We take reasonable steps to protect personal information from unauthorized access, alteration, or disclosure.</p>
+      <h4 class="mt-4">Contact Us</h4>
+      <p>If you have questions about this policy, please contact us at info@brightdentalcare.in.</p>
+    </div>
+  </section>
+
+  <footer class="main-footer">
+    <div class="footer-container">
+      <div class="footer-col">
+        <h3>Bright Dental Care</h3>
+        <p>Providing advanced dental care with modern technology and compassionate service.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home" class="text-white text-decoration-none">Home</a></li>
+          <li><a href="#about" class="text-white text-decoration-none">About</a></li>
+          <li><a href="#treatments" class="text-white text-decoration-none">Treatments</a></li>
+          <li><a href="#privacy" class="text-white text-decoration-none">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Follow Us</h4>
+        <div class="social-icons mt-3">
+          <a href="#" class="social-link"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="social-link"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="social-link"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 Bright Dental Care | All Rights Reserved</div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+  <script>
+    const images = ["assets/images/hero/Banner_img_1.jpg", "assets/images/hero/Banner_img_2.jpg", "assets/images/hero/Banner_img_3.jpg"];
+    let current = 0;
+    const hero = document.querySelector(".hero-section");
+    function updateBackground() { hero.style.backgroundImage = `url(${images[current]})`; }
+    function nextSlide() { current = (current + 1) % images.length; updateBackground(); }
+    function prevSlide() { current = (current - 1 + images.length) % images.length; updateBackground(); }
+    updateBackground();
+  </script>
+</body>
+</html>
